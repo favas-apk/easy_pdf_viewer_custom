@@ -1,4 +1,6 @@
 name: easy_pdf_viewer_custom
+homepage: https://github.com/favas-apk/easy_pdf_viewer_custom
+repository: https://github.com/favas-apk/easy_pdf_viewer_custom
 description: A modified PDF viewer Flutter plugin
 version: 1.0.0
 
