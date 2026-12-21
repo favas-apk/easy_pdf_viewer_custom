@@ -1,0 +1,9 @@
+.dart_tool/
+.packages
+.pub/
+build/
+example/build/
+.idea/
+.vscode/
+.DS_Store
+*.iml
